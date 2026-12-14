@@ -10,7 +10,7 @@ const parts = [
   'then a pinch of sugar and a splash of noodle water',
   '— glossy, sweet-sour, unmistakably home.',
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 200) {
   throw new Error('entry exceeds the 200 character cap');
